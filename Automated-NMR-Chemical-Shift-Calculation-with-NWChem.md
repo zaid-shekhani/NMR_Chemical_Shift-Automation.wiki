@@ -234,7 +234,7 @@ Before running the automation, ensure you have completed the prerequisites menti
 
 By following these steps, the automation will convert the SMILES to the NWChem input file and perform the necessary calculations to obtain the chemical shift values. The results will be displayed in the terminal.
 
-You can find the chemical shift results saved in the result.txt file in your working directory.
+You can find the chemical shift results saved in the **result.txt** file in your working directory.
 
 **Note:** Make sure to replace "CCO" with the appropriate SMILES representation for the molecule you want to calculate the chemical shifts for.
 
