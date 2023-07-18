@@ -182,7 +182,7 @@ Thus, the chemical shift for the first carbon of ethanol is:
    ```
    Chemical shift = 195.4494 - 132.5255 = 62.9239
    ```
-And for the second carbon:
+And for the second carbon:You can find the chemical shift results saved in the result.txt file in your working directory.
    ```
    Chemical shift = 195.4494 - 174.7759 = 20.6735
    ```
@@ -237,6 +237,10 @@ Before running the automation, ensure you have completed the prerequisites menti
    ```
 
 By following these steps, the automation will convert the SMILES to the NWChem input file and perform the necessary calculations to obtain the chemical shift values. The results will be displayed in the terminal.
+
+![Image2](Images/Screenshot from 2023-07-18 11-23-09.png)
+
+You can find the chemical shift results saved in the result.txt file in your working directory.
 
 **Note:** Make sure to replace "CCO" with the appropriate SMILES representation for the molecule you want to calculate the chemical shifts for.
 
