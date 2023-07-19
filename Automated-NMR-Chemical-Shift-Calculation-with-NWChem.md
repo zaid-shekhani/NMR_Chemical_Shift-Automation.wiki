@@ -231,6 +231,7 @@ Before running the automation, ensure you have completed the prerequisites menti
    ```
    ./run_scripts.sh "CCO"
    ```
+<img src="https://github.com/zaid-shekhani/NMR_Chemical_Shift-Automation/blob/main/Images/Screenshot.png" align="center">
 
 By following these steps, the automation will convert the SMILES to the NWChem input file and perform the necessary calculations to obtain the chemical shift values. The results will be displayed in the terminal.
 
